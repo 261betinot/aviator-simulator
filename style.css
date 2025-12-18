@@ -1,0 +1,32 @@
+style.css
+body {
+    background: #0b132b;
+    font-family: Arial;
+    color: white;
+    text-align: center;
+    margin-top: 100px;
+}
+
+.card {
+    background: #1c2541;
+    width: 320px;
+    margin: auto;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 0 15px black;
+}
+
+.multiplier {
+    font-size: 42px;
+    margin: 20px 0;
+    color: #5bc0be;
+}
+
+.btn {
+    display: inline-block;
+    padding: 10px 20px;
+    background: #5bc0be;
+    color: black;
+    text-decoration: none;
+    border-radius: 6px;
+}
